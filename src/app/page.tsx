@@ -84,10 +84,10 @@ export default function LandingPage() {
           href: "/reservations",
         },
       ]}
-      videoSrc="http://img.b2bpic.net/free-photo/juicy-bacon-cheeseburger_23-2151950563.jpg"
+      videoSrc="http://img.b2bpic.net/free-photo/juicy-bacon-cheeseburger_23-2151950563.jpg?_wi=1"
       imageAlt="Slow-motion video of burger grilling, cheese melting, fries, and shakes"
       showDimOverlay={true}
-      imageSrc="http://img.b2bpic.net/free-photo/juicy-bacon-cheeseburger_23-2151950563.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/juicy-bacon-cheeseburger_23-2151950563.jpg?_wi=2"
     />
   </div>
 
@@ -159,7 +159,7 @@ export default function LandingPage() {
               text: "Day & Night",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/juicy-bacon-cheeseburger_23-2151950563.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/juicy-bacon-cheeseburger_23-2151950563.jpg?_wi=3",
           imageAlt: "juicy grilled burger close up",
         },
         {
@@ -190,7 +190,7 @@ export default function LandingPage() {
           title: "Made For Gatherings",
           description: "Perfect for friends and family to create shared moments.",
           media: {
-            imageSrc: "http://img.b2bpic.net/free-photo/young-beautiful-woman-hairdresser-apron-making-heart-gesture-with-fingers-smiling-cheerfully-standing-green-wall_141793-64654.jpg",
+            imageSrc: "http://img.b2bpic.net/free-photo/young-beautiful-woman-hairdresser-apron-making-heart-gesture-with-fingers-smiling-cheerfully-standing-green-wall_141793-64654.jpg?_wi=1",
             imageAlt: "Group of friends enjoying food outdoors",
           },
           items: [
@@ -207,7 +207,7 @@ export default function LandingPage() {
               text: "Special Occasions",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/cooking-vlogger_23-2148161769.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/cooking-vlogger_23-2148161769.jpg?_wi=1",
           imageAlt: "juicy grilled burger close up",
         },
       ]}
@@ -227,7 +227,7 @@ export default function LandingPage() {
           role: "Regular Customer",
           company: "Local Resident",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/young-beautiful-woman-hairdresser-apron-making-heart-gesture-with-fingers-smiling-cheerfully-standing-green-wall_141793-64654.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-beautiful-woman-hairdresser-apron-making-heart-gesture-with-fingers-smiling-cheerfully-standing-green-wall_141793-64654.jpg?_wi=2",
         },
         {
           id: "2",
@@ -235,7 +235,7 @@ export default function LandingPage() {
           role: "Food Blogger",
           company: "Taste Sialkot",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/cooking-vlogger_23-2148161769.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/cooking-vlogger_23-2148161769.jpg?_wi=2",
         },
         {
           id: "3",
